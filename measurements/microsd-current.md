@@ -10,7 +10,7 @@ with the card left powered (SD Sleep not set to Power off).
 | Board | Snap 4.0. LS1/LS2 v4 boards are expected to give the same results (same PCB design; not measured) |
 | Firmware | Snap4 4.51. The previous Snap firmware was checked and showed the same currents |
 | Supply voltage | 4 V (Power Profiler Kit II output) |
-| Sample rate, channels | |
+| Sample rate, channels | 48 kHz, 1 channel |
 | Meter | Nordic Power Profiler Kit II |
 | Cards | Purchased from B&H Photo |
 
