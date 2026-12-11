@@ -20,14 +20,14 @@ Record mA and sleep mA are for the whole recorder, not the card alone.
 
 | Brand | Model | GB | Record mA | Sleep mA | Date | Notes |
 |---|---|---|---|---|---|---|
+| Kingston | Canvas Select Plus | 256 | 42 | 1.34 | 2026-12-11 | |
+| SanDisk | Extreme | 1000 | 47 | 1.69 | 2026-12-11 | |
+| Lexar | 633x (LSDMI256BBNL633A) | 256 | 49 | 55 | 2026-12-11 | Sleep higher than record |
+| Lexar | Silver Plus | 256 | 51 | 64 | 2026-12-11 | Sleep higher than record (confirmed, not a typo) |
+| PNY | Elite-X | 256 | 63 | 1.8 | 2026-12-11 | |
+| Kingston | Canvas Go! Plus (SDCG4/256GB) | 256 | 73 | 44 | 2026-12-11 | |
 | Samsung | Sonic Pro Plus | 256 | 79 | 48 | 2026-12-11 | |
 | Samsung | T9 | 256 | 82 | 51 | 2026-12-11 | |
-| Lexar | Silver Plus | 256 | 51 | 64 | 2026-12-11 | Sleep higher than record (confirmed, not a typo) |
-| Kingston | Canvas Select Plus | 256 | 42 | 1.34 | 2026-12-11 | |
-| PNY | Elite-X | 256 | 63 | 1.8 | 2026-12-11 | |
-| Lexar | 633x (LSDMI256BBNL633A) | 256 | 49 | 55 | 2026-12-11 | Sleep higher than record |
-| PNY | EX microSD Express (P-SDU256P31880EXP-GE) | 256 | 102 | 73 | 2026-12-11 | microSD Express card |
-| Kingston | Canvas Go! Plus (SDCG4/256GB) | 256 | 73 | 44 | 2026-12-11 | |
-| SanDisk | Extreme | 256 | 88 | 58 | 2026-12-11 | |
-| SanDisk | Extreme | 1000 | 47 | 1.69 | 2026-12-11 | |
 | SanDisk | Extreme | 2000 | 86 | 55 | 2026-12-11 | |
+| SanDisk | Extreme | 256 | 88 | 58 | 2026-12-11 | |
+| PNY | EX microSD Express (P-SDU256P31880EXP-GE) | 256 | 102 | 73 | 2026-12-11 | microSD Express card |
