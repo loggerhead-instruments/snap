@@ -169,3 +169,41 @@ so the card was empty.
 - Reformatting did not change the result: the same spells of writes up to 146 ms as on the
   nearly full card, the first within 0.04 GB. When the card was new (fast fill above) the
   longest write in the first 1.1 GB was 84 ms, with none over 100 ms.
+
+Sweep 5, five files at each rate, 21 rounds (528 files, 11.29 GB, 9 h 11 min), same card after
+a full format (quick format off), 2026-12-14. Totals from WRTEST.TXT. The run had 249.93 GB free.
+
+| Rate | Files | Files with drops | Dropped s | Share of audio dropped | Longest write ms |
+|---|---|---|---|---|---|
+| 48 kHz | 108 | 0 | 0.000 | 0% | 172 |
+| 96 kHz | 105 | 1 | 0.013 | 0.0002% | 146 |
+| 200 kHz | 105 | 26 | 42.593 | 0.7% | 163 |
+| 250 kHz | 105 | 56 | 78.497 | 1.2% | 145 |
+| 300 kHz | 105 | 74 | 160.965 | 2.6% | 149 |
+
+- Highest rate with no drops, and none at any lower rate: 48 kHz.
+- Whole run: 689,130 writes, 9,164 over 50 ms, 2,071 over 100 ms, none over 250 ms; longest
+  write 172 ms; longest open 150 ms, longest close 120 ms; 282.1 s of audio dropped. No errors
+  or restarts.
+- A full format did not remove the spells of slow writes either. Over all the sweeps this card
+  has dropped nothing at 48 kHz mono and has never had a write over 250 ms.
+
+#### SanDisk Extreme 1 TB
+
+Card name SN01T, SN 91A082B8, made 2/2025, 1023.9 GB, exFAT, 512 KB clusters, 1 channel,
+2026-12-14. Five files at each rate, 2 rounds and part of a third (68 files, 1.39 GB,
+1 h 11 min). Totals from WRTEST.TXT. The run had 1023.30 GB free, so the card was empty.
+
+| Rate | Files | Files with drops | Dropped s | Longest write ms |
+|---|---|---|---|---|
+| 48 kHz | 15 | 0 | 0.000 | 15 |
+| 96 kHz | 15 | 0 | 0.000 | 30 |
+| 200 kHz | 15 | 1 | 0.020 | 83 |
+| 250 kHz | 13 | 0 | 0.000 | 25 |
+| 300 kHz | 10 | 0 | 0.000 | 24 |
+
+- Highest rate with no drops, and none at any lower rate: 96 kHz, because of one 83 ms write
+  in a 200 kHz file (20 ms dropped). It was the only write over 50 ms in 84,684.
+- Longest open 19 ms, longest close 8 ms. No errors or restarts.
+- Not yet tested in a sweep on a nearly full card. In the earlier fast fill of a 1 TB SanDisk
+  Extreme (SDWriteTest/TEST-LOG.md, run 2) the longest write was 258 ms.
